@@ -1,5 +1,5 @@
 (function () {
-  // 🔹 Task 1: Order System (setTimeout)
+  //
   function orderSystem() {
     console.log("Order placed");
 
@@ -16,7 +16,7 @@
     }, 5000);
   }
 
-  // 🔹 Task 2: Digital Clock (setInterval)
+  // 
   function digitalClock() {
     let count = 0;
 
@@ -32,7 +32,7 @@
     }, 1000);
   }
 
-  // 🔹 Task 3: Callback Hell Simulation
+  //
   function loginUser(callback) {
     setTimeout(() => {
       console.log("User Logged In");
@@ -64,7 +64,7 @@
     });
   }
 
-  // 🔹 Task 4: Fake API Promise
+  // 
   function getProducts() {
     return new Promise((resolve, reject) => {
       setTimeout(() => {
@@ -96,7 +96,7 @@
       });
   }
 
-  // ▶ Run all tasks
+  // 
   orderSystem();
   digitalClock();
   runCallbackHell();
